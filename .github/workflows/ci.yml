@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Format, Lint, Typecheck & Build
+    name: Format & Lint
     runs-on: ubuntu-latest
 
     steps:
@@ -33,9 +33,3 @@ jobs:
 
       - name: Run ESLint
         run: npm run lint
-
-      - name: Run TypeScript typecheck
-        run: npm run typecheck
-
-      - name: Build production bundle
-        run: npm run build

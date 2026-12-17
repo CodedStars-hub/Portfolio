@@ -1,30 +1,26 @@
 # Portfolio
 
-Personal portfolio website for [CodedStars-hub](https://github.com/CodedStars-hub), built with Next.js, TypeScript, and Tailwind CSS.
+Personal portfolio website for [CodedStars-hub](https://github.com/CodedStars-hub), built with **HTML**, **CSS**, and **JavaScript**.
 
 ## Tech Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **Linting & Formatting:** ESLint + Prettier (`prettier-plugin-tailwindcss`)
+- **Markup:** HTML5
+- **Styling:** Vanilla CSS3 (with CSS Custom Properties)
+- **Scripting:** Vanilla JavaScript (ES Modules)
+- **Linting & Formatting:** ESLint + Prettier
 - **CI:** GitHub Actions (`.github/workflows/ci.yml`)
 
 ## Getting Started
 
-1. **Install dependencies:**
+You can open `index.html` directly in your browser, or use the local dev server:
+
+1. **Install dev dependencies:**
 
    ```bash
    npm install
    ```
 
-2. **Configure environment variables (optional):**
-
-   ```bash
-   cp .env.example .env.local
-   ```
-
-3. **Start the development server:**
+2. **Start the local development server:**
 
    ```bash
    npm run dev
@@ -34,29 +30,30 @@ Personal portfolio website for [CodedStars-hub](https://github.com/CodedStars-hu
 
 ## Available Scripts
 
-| Script                 | Description                              |
-| ---------------------- | ---------------------------------------- |
-| `npm run dev`          | Start the local development server       |
-| `npm run build`        | Build the production application         |
-| `npm run start`        | Start the production server              |
-| `npm run lint`         | Run ESLint checks                        |
-| `npm run lint:fix`     | Auto-fix ESLint issues                   |
-| `npm run format`       | Format all files with Prettier           |
-| `npm run format:check` | Check formatting without modifying files |
-| `npm run typecheck`    | Run TypeScript compiler type checking    |
+| Script                 | Description                                            |
+| ---------------------- | ------------------------------------------------------ |
+| `npm run dev`          | Serve the site locally on port 3000                    |
+| `npm run lint`         | Run ESLint checks on JavaScript files                  |
+| `npm run lint:fix`     | Auto-fix ESLint issues                                 |
+| `npm run format`       | Format HTML, CSS, JS, and Markdown files with Prettier |
+| `npm run format:check` | Check formatting without modifying files               |
 
 ## Project Structure
 
 ```text
 ├── .github/            # CI workflows and issue/PR templates
 ├── .vscode/            # Recommended editor settings and extensions
-├── public/             # Static assets (images, icons, fonts)
-└── src/
-    ├── app/            # Next.js App Router pages, layouts, and styles
-    ├── components/     # Reusable UI components
-    ├── data/           # Portfolio content (projects, experience, skills)
-    ├── lib/            # Utility functions and helpers
-    └── types/          # Shared TypeScript types
+├── assets/
+│   ├── fonts/          # Custom web fonts
+│   ├── icons/          # SVG icons and favicons
+│   └── images/         # Portfolio images and media
+├── css/
+│   ├── reset.css       # Base CSS reset
+│   ├── variables.css   # Theme tokens (colors, typography, spacing)
+│   └── styles.css      # Main stylesheet
+├── js/
+│   └── main.js         # Main JavaScript entry point
+└── index.html          # Main HTML document
 ```
 
 ## License

@@ -6,6 +6,5 @@
 
 - [ ] Code is formatted (`npm run format:check`)
 - [ ] ESLint passes (`npm run lint`)
-- [ ] TypeScript typecheck passes (`npm run typecheck`)
-- [ ] Production build succeeds (`npm run build`)
+- [ ] Tested locally in the browser (`npm run dev`)
 - [ ] Responsive layout and accessibility verified
